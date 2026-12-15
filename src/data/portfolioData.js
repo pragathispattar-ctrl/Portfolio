@@ -289,63 +289,6 @@ export const portfolioData = {
 
   projects: [
     {
-      id: "sesame-genetic-diversity",
-      title: "Sesame Genetic Diversity (ISSR)",
-      category: "Genetic Diversity | Bioinformatics",
-      badge: "Molecular Markers",
-      githubUrl: "https://github.com/pragathispattar-ctrl/Assessment-of-Genetic-Markers-in-Sesame-using-ISSR-Markers",
-      shortDescription: "Molecular marker study assessing genetic diversity across six sesame genotypes using ISSR primers, PCR optimization and UPGMA cluster analysis.",
-      description: "Assessed genetic diversity among six sesame (Sesamum indicum) genotypes using ISSR molecular markers, covering DNA isolation, PCR optimization, band scoring and cluster analysis.",
-      keyActivities: [
-        "Isolated DNA from young leaves using a modified Doyle & Doyle protocol, with RNase and Proteinase K treatment to remove RNA and protein contamination",
-        "Checked DNA quantity and quality with Scandrop and 1% agarose gel electrophoresis (purity ratios 1.77 to 2.01, with PKVNT-11 showing the best ratio at 1.82)",
-        "Optimized PCR conditions and scored bands for presence or absence across seven ISSR primers that all amplified in every variety"
-      ],
-      metrics: [
-        { label: "ISSR Primers", value: "7 Primers", detail: "All amplified across varieties" },
-        { label: "UPGMA Clustering", value: "2 Major Clusters", detail: "Jaccard similarity" },
-        { label: "Genotypes Studied", value: "6", detail: "Sesame varieties assessed" }
-      ],
-      tools: [
-        "ISSR Markers",
-        "PCR",
-        "Gel Electrophoresis",
-        "UPGMA Clustering",
-        "DNA Extraction",
-        "DNA Isolation",
-        "Jaccard's Coefficient",
-        "NTSYS"
-      ],
-      insights: "Jaccard's coefficient and UPGMA clustering grouped the six genotypes into two major clusters. One cluster holds MBS-825 and JLT-26 in one sub-class and AKT-64 in the other. The second holds N8 in one sub-class and PKVNT-11 with AKT-101 in the other. This gives a molecular view of how the genotypes relate, which can inform breeding for traits like yield, disease resistance and oil quality."
-    },
-    {
-      id: "grape-callus-induction",
-      title: "Grape Callus Induction Protocol",
-      category: "Plant Biotechnology | Protocol Development",
-      badge: "Plant Tissue Culture",
-      githubUrl: "https://github.com/pragathispattar-ctrl/Differential-Embryogenic-Callus-Induction-in-Grape-Vegetative-and-Reproductive-Explants",
-      shortDescription: "In vitro regeneration study comparing embryogenic callus induction across grape bud inflorescence and leaf meristem explants.",
-      description: "Developed an in vitro regeneration protocol for embryogenic callus induction in grape (Vitis vinifera) at ICAR-NRCG. Compared bud inflorescence and leaf meristem explants on MS and Nitsch media with varying concentrations of plant growth regulators and sucrose.",
-      keyActivities: [
-        "Applied a sterilization treatment (Bavistin, 1% NaOCl with Tween 20, and 70% ethanol) that gave low contamination",
-        "Inoculated sterilized explants across multiple MS and Nitsch media formulations",
-        "Recorded and compared callus induction percentages for every medium and both explant types"
-      ],
-      metrics: [
-        { label: "Bud Inflorescence", value: "85.71%", detail: "Best: Nitsch IV(II)" },
-        { label: "Leaf Meristem", value: "100%", detail: "Best: MS V" }
-      ],
-      tools: [
-        "Plant Tissue Culture",
-        "Aseptic Technique",
-        "MS Media",
-        "Nitsch Media",
-        "Plant Growth Regulators",
-        "Explant Sterilization"
-      ],
-      insights: "Identified the best-performing media for each explant. Nitsch IV(II), supplemented with BAP (9 µmol), NAO (5 µmol) and 6% sucrose, gave 85.71% callus induction in bud inflorescence. MS V, supplemented with TDZ (1 µmol), 2,4-D (1 µmol), NAO (1 µmol) and 2% sucrose, gave 100% in leaf meristem. The results show that the right medium depends strongly on explant type, giving a clear starting point for grape regeneration work."
-    },
-    {
       id: "customer-shopping-behavior",
       title: "Customer Shopping Behavior Analysis",
       category: "Data Analytics | Business Intelligence",
@@ -407,6 +350,63 @@ export const portfolioData = {
         { month: "May", revenue: 108 },
         { month: "Jun", revenue: 113 }
       ]
+    },
+    {
+      id: "sesame-genetic-diversity",
+      title: "Sesame Genetic Diversity (ISSR)",
+      category: "Genetic Diversity | Bioinformatics",
+      badge: "Molecular Markers",
+      githubUrl: "https://github.com/pragathispattar-ctrl/Assessment-of-Genetic-Markers-in-Sesame-using-ISSR-Markers",
+      shortDescription: "Molecular marker study assessing genetic diversity across six sesame genotypes using ISSR primers, PCR optimization and UPGMA cluster analysis.",
+      description: "Assessed genetic diversity among six sesame (Sesamum indicum) genotypes using ISSR molecular markers, covering DNA isolation, PCR optimization, band scoring and cluster analysis.",
+      keyActivities: [
+        "Isolated DNA from young leaves using a modified Doyle & Doyle protocol, with RNase and Proteinase K treatment to remove RNA and protein contamination",
+        "Checked DNA quantity and quality with Scandrop and 1% agarose gel electrophoresis (purity ratios 1.77 to 2.01, with PKVNT-11 showing the best ratio at 1.82)",
+        "Optimized PCR conditions and scored bands for presence or absence across seven ISSR primers that all amplified in every variety"
+      ],
+      metrics: [
+        { label: "ISSR Primers", value: "7 Primers", detail: "All amplified across varieties" },
+        { label: "UPGMA Clustering", value: "2 Major Clusters", detail: "Jaccard similarity" },
+        { label: "Genotypes Studied", value: "6", detail: "Sesame varieties assessed" }
+      ],
+      tools: [
+        "ISSR Markers",
+        "PCR",
+        "Gel Electrophoresis",
+        "UPGMA Clustering",
+        "DNA Extraction",
+        "DNA Isolation",
+        "Jaccard's Coefficient",
+        "NTSYS"
+      ],
+      insights: "Jaccard's coefficient and UPGMA clustering grouped the six genotypes into two major clusters. One cluster holds MBS-825 and JLT-26 in one sub-class and AKT-64 in the other. The second holds N8 in one sub-class and PKVNT-11 with AKT-101 in the other. This gives a molecular view of how the genotypes relate, which can inform breeding for traits like yield, disease resistance and oil quality."
+    },
+    {
+      id: "grape-callus-induction",
+      title: "Grape Callus Induction Protocol",
+      category: "Plant Biotechnology | Protocol Development",
+      badge: "Plant Tissue Culture",
+      githubUrl: "https://github.com/pragathispattar-ctrl/Differential-Embryogenic-Callus-Induction-in-Grape-Vegetative-and-Reproductive-Explants",
+      shortDescription: "In vitro regeneration study comparing embryogenic callus induction across grape bud inflorescence and leaf meristem explants.",
+      description: "Developed an in vitro regeneration protocol for embryogenic callus induction in grape (Vitis vinifera) at ICAR-NRCG. Compared bud inflorescence and leaf meristem explants on MS and Nitsch media with varying concentrations of plant growth regulators and sucrose.",
+      keyActivities: [
+        "Applied a sterilization treatment (Bavistin, 1% NaOCl with Tween 20, and 70% ethanol) that gave low contamination",
+        "Inoculated sterilized explants across multiple MS and Nitsch media formulations",
+        "Recorded and compared callus induction percentages for every medium and both explant types"
+      ],
+      metrics: [
+        { label: "Bud Inflorescence", value: "85.71%", detail: "Best: Nitsch IV(II)" },
+        { label: "Leaf Meristem", value: "100%", detail: "Best: MS V" }
+      ],
+      tools: [
+        "Plant Tissue Culture",
+        "Aseptic Technique",
+        "MS Media",
+        "Nitsch Media",
+        "Plant Growth Regulators",
+        "Explant Sterilization"
+      ],
+      insights: "Identified the best-performing media for each explant. Nitsch IV(II), supplemented with BAP (9 µmol), NAO (5 µmol) and 6% sucrose, gave 85.71% callus induction in bud inflorescence. MS V, supplemented with TDZ (1 µmol), 2,4-D (1 µmol), NAO (1 µmol) and 2% sucrose, gave 100% in leaf meristem. The results show that the right medium depends strongly on explant type, giving a clear starting point for grape regeneration work."
     },
     {
       id: "technova-hr-lms",
