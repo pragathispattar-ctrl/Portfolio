@@ -24,6 +24,80 @@ import {
 } from 'lucide-react';
 
 export default function ProjectCardVisual({ project }) {
+  if (project.id === 'sesame-genetic-diversity') {
+    const analyses = [
+      { name: 'ISSR Primers', rate: '7 Primers', detail: 'All amplified across varieties' },
+      { name: 'UPGMA Clustering', rate: '2 Major Clusters', detail: 'Jaccard similarity' }
+    ];
+
+    return (
+      <div className="w-full h-48 rounded-xl bg-slate-100/90 dark:bg-black/50 border border-slate-200 dark:border-white/[0.08] p-3 flex flex-col justify-between overflow-hidden transition-colors">
+        <div className="flex items-center justify-between gap-2 text-[10px] sm:text-[11px] font-mono border-b border-slate-200 dark:border-white/[0.06] pb-1.5">
+          <span className="text-cyan-700 dark:text-cyan-400 font-semibold">ISSR DIVERSITY ANALYSIS</span>
+          <span className="text-emerald-600 dark:text-emerald-400 font-bold shrink-0">6 GENOTYPES</span>
+        </div>
+
+        <div className="grid grid-cols-2 gap-2 my-auto">
+          {analyses.map((analysis) => (
+            <div
+              key={analysis.name}
+              className="p-2 rounded-lg bg-white dark:bg-white/[0.03] border border-slate-200 dark:border-white/[0.08]"
+            >
+              <p className="text-[9px] sm:text-[10px] font-mono text-slate-500 dark:text-slate-400 truncate">{analysis.name}</p>
+              <p className="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-tight">{analysis.rate}</p>
+              <p className="mt-1 text-[8px] sm:text-[9px] font-mono text-cyan-700 dark:text-cyan-300 leading-tight">{analysis.detail}</p>
+            </div>
+          ))}
+        </div>
+
+        <div className="flex items-center justify-between text-[9px] sm:text-[10px] font-mono text-slate-500 dark:text-slate-400 pt-1 border-t border-slate-200 dark:border-white/[0.06]">
+          <span>Doyle &amp; Doyle DNA Isolation</span>
+          <span>NTSYS Analysis</span>
+        </div>
+      </div>
+    );
+  }
+
+  if (project.id === 'grape-callus-induction') {
+    const explants = [
+      { name: 'Bud Inflorescence', rate: '85.71%', value: 85.71, medium: 'Best: Nitsch IV(II)' },
+      { name: 'Leaf Meristem', rate: '100%', value: 100, medium: 'Best: MS V' }
+    ];
+
+    return (
+      <div className="w-full h-48 rounded-xl bg-slate-100/90 dark:bg-black/50 border border-slate-200 dark:border-white/[0.08] p-3 flex flex-col justify-between overflow-hidden transition-colors">
+        <div className="flex items-center justify-between gap-2 text-[10px] sm:text-[11px] font-mono border-b border-slate-200 dark:border-white/[0.06] pb-1.5">
+          <span className="text-cyan-700 dark:text-cyan-400 font-semibold">CALLUS INDUCTION BY EXPLANT</span>
+          <span className="text-emerald-600 dark:text-emerald-400 font-bold shrink-0">UP TO 100%</span>
+        </div>
+
+        <div className="grid grid-cols-2 gap-2 my-auto">
+          {explants.map((explant) => (
+            <div
+              key={explant.name}
+              className="p-2 rounded-lg bg-white dark:bg-white/[0.03] border border-slate-200 dark:border-white/[0.08]"
+            >
+              <p className="text-[9px] sm:text-[10px] font-mono text-slate-500 dark:text-slate-400 truncate">{explant.name}</p>
+              <p className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-tight">{explant.rate}</p>
+              <div className="h-1 rounded-full bg-slate-200 dark:bg-white/[0.08] my-1 overflow-hidden">
+                <div
+                  className="h-full rounded-full bg-emerald-500"
+                  style={{ width: `${explant.value}%` }}
+                />
+              </div>
+              <p className="text-[8px] sm:text-[9px] font-mono text-cyan-700 dark:text-cyan-300 truncate">{explant.medium}</p>
+            </div>
+          ))}
+        </div>
+
+        <div className="flex items-center justify-between text-[9px] sm:text-[10px] font-mono text-slate-500 dark:text-slate-400 pt-1 border-t border-slate-200 dark:border-white/[0.06]">
+          <span>MS &amp; Nitsch Media</span>
+          <span>Aseptic Protocol</span>
+        </div>
+      </div>
+    );
+  }
+
   // 1. Customer Shopping Behavior: Donut chart & subscriber revenue comparison
   if (project.id === 'customer-shopping-behavior') {
     const pieData = [
